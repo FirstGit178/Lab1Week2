@@ -1,4 +1,4 @@
-package com.example.week2v;
+package ie.atu.week2v;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
